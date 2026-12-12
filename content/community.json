@@ -1,0 +1,101 @@
+{
+  "_note": "Community chapters, verbatim from the brochure: the four generations, nature, community life, the six ways to live and a day at Jazzberry Villas.",
+  "generations": {
+    "eyebrow": "One address. Four generations.",
+    "title": "A community that brings generations together",
+    "lede": "Every generation has a different dream.",
+    "items": [
+      { "label": "Grandparents", "body": "Peace, dignity, wellness, companionship and a relaxed lifestyle." },
+      { "label": "Parents", "body": "Security, convenience, quality living and a valuable asset for the future." },
+      { "label": "Young adults", "body": "Independence, connectivity, recreation and a vibrant social environment." },
+      { "label": "Children", "body": "Open spaces, nature, friendship, outdoor activities and a happy childhood." }
+    ],
+    "body": "JAZZBERRY VILLAS brings these aspirations together through a harmonious residential ecosystem. Here, children grow with the guidance of elders. Families celebrate festivals together. Neighbours become friends. Friendships become lifelong relationships.",
+    "statement": "The greatest luxury is not simply owning a beautiful home. It is having a beautiful community around you.",
+    "image": "images/community/four-generations-family.jpg",
+    "_note": "The headline says four generations; the brochure names four life stages (grandparents, parents, young adults, children). The illustration shows six people across three generations.",
+    "_source": "brochure p5"
+  },
+  "nature": {
+    "eyebrow": "Greener. Healthier. Happier.",
+    "title": "Where nature becomes part of your home",
+    "lede": "Landscaped open spaces are an integral part of the envisioned lifestyle.",
+    "points": [
+      "Tree-lined walking pathways",
+      "Landscaped gardens, lawns and relaxation zones",
+      "Shaded seating for senior citizens",
+      "Outdoor spaces for family interaction",
+      "Children's play and activity areas",
+      "Peaceful corners for reading and meditation"
+    ],
+    "body": "A morning walk becomes a daily pleasure. An evening outdoors becomes family time.",
+    "statement": "Live closer to nature. Live closer to happiness.",
+    "image": "images/community/garden-night-bollard-lights.jpg",
+    "qualifier": "envisioned",
+    "_source": "brochure p7"
+  },
+  "communityLife": {
+    "eyebrow": "The joy of belonging",
+    "title": "Where neighbours become family",
+    "lede": "Community lifestyle possibilities:",
+    "points": [
+      "Elegant clubhouse and multipurpose gathering spaces",
+      "Indoor recreation and games",
+      "Outdoor sports and fitness activities",
+      "Swimming and leisure facilities, where provided",
+      "Spaces for family celebrations and community events",
+      "Cafeteria and social interaction areas",
+      "Children's activity and play zones",
+      "Spaces for cultural gatherings and festivals"
+    ],
+    "statement": "Celebrate birthdays, festivals, anniversaries and family milestones together.",
+    "image": "images/community/garden-jazzberry-love-sign.jpg",
+    "qualifier": "Proposed facilities. The brochure calls these 'possibilities'; keep that word.",
+    "_source": "brochure p8"
+  },
+  "streets": {
+    "eyebrow": "Walkable. Green. Safe.",
+    "title": "Streets made for living",
+    "body": "Paved, tree-lined avenues with footpaths, planting strips and street lighting make morning walks, evening strolls and cycling a daily pleasure for every generation.",
+    "images": ["images/community/street-morning-walk.jpg", "images/community/street-elderly-couple-cyclist.jpg"],
+    "_source": "brochure p19"
+  },
+  "entrance": {
+    "eyebrow": "A grand arrival",
+    "title": "The entrance",
+    "body": "A landscaped gateway with a timber-roofed arrival court, water feature, tall green screens and warm accent lighting welcomes residents and guests.",
+    "caption": "Entrance avenue lined with compound walls, timber gates and stone pillars.",
+    "images": ["images/community/entrance-arrival-court.jpg", "images/community/entrance-avenue.jpg"],
+    "_source": "brochure p18"
+  },
+  "waysToLive": {
+    "title": ["One destination.", "Multiple ways to live."],
+    "lede": "Choose the lifestyle that reflects your dreams.",
+    "items": [
+      { "no": "01", "key": "independent-villas", "title": "Independent Villas", "body": "Privacy, space and an exclusive family lifestyle." },
+      { "no": "02", "key": "community-living", "title": "Landscaped Community Living", "body": "Green spaces and meaningful connections." },
+      { "no": "03", "key": "wellness-living", "title": "Wellness-Oriented Living", "body": "A lifestyle that encourages health and happiness." },
+      { "no": "04", "key": "peaceful-retirement", "title": "Peaceful Retirement", "body": "Comfort, companionship and dignity." },
+      { "no": "05", "key": "residential-plots", "title": "Residential Plots", "body": "The freedom to create your own dream home." },
+      { "no": "06", "key": "farm-living", "title": "Farm Living", "body": "A natural connection with land and open spaces." }
+    ],
+    "body": "One family may prefer a villa, another a plot to build on. Retired parents may live close to their children, and the next generation may build on a plot.",
+    "statement": "Different homes. Different aspirations. One shared sense of belonging.",
+    "_source": "brochure p24"
+  },
+  "day": {
+    "eyebrow": "The Jazzberry lifestyle",
+    "title": "A day at Jazzberry Villas",
+    "moments": [
+      { "time": "Early morning", "body": "Begin your day with a refreshing walk, yoga or meditation amidst greenery." },
+      { "time": "Morning", "body": "Enjoy quality family time, fresh surroundings and the comfort of your own home." },
+      { "time": "Afternoon", "body": "Children learn, play and explore. Families enjoy their private spaces. Retired residents relax and socialise." },
+      { "time": "Evening", "body": "Meet friends, enjoy recreation, spend time in the gardens or simply watch the sunset." },
+      { "time": "Weekends and celebrations", "body": "Community gatherings, cultural celebrations, children's activities and memorable occasions bring families together." }
+    ],
+    "statement": "A community designed around living, not merely residing.",
+    "image": "images/community/entrance-avenue.jpg",
+    "_imageNote": "The brochure uses a wide crop of the entrance avenue here. Image pairings per moment are a design decision for Phase 2, not brochure content.",
+    "_source": "brochure p25"
+  }
+}

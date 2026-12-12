@@ -1,0 +1,17 @@
+{
+  "_note": "SAMPLE REVIEWS, written to show how the testimonials section looks for an internal preview. They are NOT from real customers and the names are stand-ins. LAUNCH BLOCKER: replace every entry with a real, permitted review and set \"sample\" to false before the site goes public (the content checker fails a launch build while it is true).",
+  "sample": true,
+  "badge": "Testimonials",
+  "title": ["Words from", "Our Families"],
+  "lede": "What families say after visiting Jazzberry Villas.",
+  "items": [
+    { "name": "Saran Adhith", "location": "Coimbatore", "rating": 5, "quote": "The idea of four generations in one community is what won us over. The site visit was calm, clear and never rushed." },
+    { "name": "Karthik Subramanian", "location": "Tiruppur", "rating": 5, "quote": "Wide roads, a simple layout and a team that answered every question we had about the plots." },
+    { "name": "Priya Raghavan", "location": "Erode", "rating": 5, "quote": "My parents loved the walking streets and the gardens. It felt like a place planned for them too." },
+    { "name": "Arun Prakash", "location": "Avinashi", "rating": 5, "quote": "The floor plans were explained room by room. We could picture our whole family living there." },
+    { "name": "Divya Lakshmi", "location": "Chennai", "rating": 5, "quote": "We wanted a home close to the highway but away from the noise. This is exactly that." },
+    { "name": "Vignesh Kumar", "location": "Bengaluru", "rating": 5, "quote": "Quick replies, clear answers and no pressure. A smooth experience from the first call." },
+    { "name": "Meera Sundaram", "location": "Salem", "rating": 5, "quote": "The children's play areas and the open lawns made the decision easy for us." },
+    { "name": "Naveen Balaji", "location": "Dubai", "rating": 5, "quote": "I enquired from abroad and still felt looked after. My family visited the site on my behalf and came back happy." }
+  ]
+}

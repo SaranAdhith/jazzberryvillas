@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-IN" data-theme="a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Design system — Jazzberry Villas prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&family=Mulish:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/tokens.css"><link rel="stylesheet" href="shared/base.css">
+<style>
+  body { transition: background-color .4s, color .4s; }
+  .sys { padding-block: var(--space-xl) var(--space-2xl); display: grid; gap: var(--space-2xl); }
+  .switch { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line-soft); }
+  .switch .wrap { display: flex; gap: .5rem; align-items: center; padding-block: .75rem; flex-wrap: wrap; }
+  .switch span { font-size: var(--step-m2); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-right: auto; }
+  .switch button { padding: .7em 1.1em; min-height: 2.75rem; border: 1px solid var(--line); font-size: var(--step-m2); letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+  .switch button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .block { display: grid; gap: var(--space-l); }
+  .block > h2 { font-size: var(--step-4); }
+  .block > p { color: var(--muted); max-width: 60ch; margin-top: calc(var(--space-m) * -1); }
+  .pairs { display: grid; gap: 1px; background: var(--line-soft); border: 1px solid var(--line-soft); }
+  @media (min-width: 48rem) { .pairs { grid-template-columns: repeat(2, 1fr); } } @media (min-width: 72rem) { .pairs { grid-template-columns: repeat(3, 1fr); } }
+  .pair-cell { padding: 1.25rem; display: grid; gap: .5rem; min-height: 8.5rem; align-content: space-between; }
+  .pair-cell b { font-family: var(--font-display); font-size: var(--step-2); font-weight: var(--display-weight); }
+  .pair-cell small { font-size: var(--step-m2); letter-spacing: .06em; display: flex; justify-content: space-between; gap: 1rem; opacity: .95; }
+  .ok { font-weight: 700; }
+  .scale { display: grid; gap: var(--space-s); }
+  .scale div { display: grid; grid-template-columns: 5.5rem 1fr; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--line-soft); padding-bottom: var(--space-s); overflow: hidden; }
+  .scale code { font: 500 .75rem/1 ui-monospace, monospace; color: var(--muted); }
+  .scale span { white-space: nowrap; }
+  .row { display: flex; flex-wrap: wrap; gap: var(--space-s); align-items: center; }
+  .demo-card { max-width: 26rem; }
+  .demo-card .media { aspect-ratio: 4 / 3; }
+  .motion { display: grid; gap: var(--space-s); }
+  .motion div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: center; font-size: var(--step-m1); color: var(--muted); }
+  .track { height: 2.25rem; position: relative; border-bottom: 1px solid var(--line-soft); }
+  .dot { position: absolute; left: 0; top: .6rem; width: 1rem; height: 1rem; background: var(--accent); border-radius: 50%; }
+  .play .dot { animation: slide var(--t) var(--e) forwards; }
+  @keyframes slide { to { left: calc(100% - 1rem); } }
+  table { border-collapse: collapse; width: 100%; font-size: var(--step-m1); }
+  th, td { text-align: left; padding: .7rem .75rem .7rem 0; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: var(--step-m2); letter-spacing: .14em; text-transform: uppercase; }
+</style>
+</head>
+<body data-proto="system">
+<div class="switch"><div class="wrap">
+  <span>Design system</span>
+  <button data-set="a" aria-pressed="true">A · Evening Estate</button>
+  <button data-set="b" aria-pressed="false">B · Daybreak</button>
+  <button data-set="c" aria-pressed="false">C · Heirloom</button>
+</div></div>
+
+<main id="main" data-no-shared class="wrap sys">
+  <section class="block">
+    <p class="eyebrow">Colour</p>
+    <h2 class="display">Colour pairs and <em>contrast</em></h2>
+    <p>Ratios are calculated live in your browser from the colours on screen. Body text needs 4.5:1 or more (WCAG AA); large headings need 3:1.</p>
+    <div class="pairs" id="pairs"></div>
+  </section>
+
+  <section class="block">
+    <p class="eyebrow">Type</p>
+    <h2 class="display">Display and <em>text</em> faces</h2>
+    <p id="fonts"></p>
+    <div class="scale" id="scale"></div>
+  </section>
+
+  <section class="block">
+    <p class="eyebrow">Components</p>
+    <h2 class="display">Buttons, links and <em>cards</em></h2>
+    <div class="row">
+      <a class="btn" href="#">Book a private site visit <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="#">Request the brochure</a>
+      <a class="link" href="#">View floor plans <span aria-hidden="true">→</span></a>
+    </div>
+    <figure class="demo-card">
+      <div class="media"><img src="assets/villa-stone-timber-single-storey.jpg" alt="Artist's impression of a low stone-and-timber villa with a covered car porch" width="1600" height="939"><span class="tag">Artist's impression</span></div>
+      <div class="card-meta"><h3>Villa designs</h3><span class="label">Four bedrooms</span></div>
+    </figure>
+    <p class="statement" style="max-width:26ch">The greatest luxury is having a beautiful community around you.</p>
+  </section>
+
+  <section class="block">
+    <p class="eyebrow">Motion</p>
+    <h2 class="display">Durations and <em>easing</em></h2>
+    <p>Shared by all three directions. Click a row to play it. Only transform, opacity and clip-path are ever animated.</p>
+    <div class="motion" id="motion"></div>
+  </section>
+
+  <section class="block">
+    <p class="eyebrow">Layout</p>
+    <h2 class="display">Space, grid and <em>breakpoints</em></h2>
+    <table>
+      <tr><th>Item</th><th>Value</th></tr>
+      <tr><td>Grid</td><td>4 columns on phones, 8 from 768 px, 12 from 1024 px</td></tr>
+      <tr><td>Page margin</td><td>18 px to 72 px, fluid</td></tr>
+      <tr><td>Gutter</td><td>16 px to 32 px, fluid</td></tr>
+      <tr><td>Section spacing</td><td>72 px to 176 px, fluid</td></tr>
+      <tr><td>Content width</td><td>1440 px maximum</td></tr>
+      <tr><td>Text measure</td><td>About 65 characters (36 rem)</td></tr>
+      <tr><td>Touch targets</td><td>48 px minimum (44 px in the header)</td></tr>
+      <tr><td>Header</td><td>72 px desktop, 64 px phone; transparent over the hero, solid after, hides on scroll down</td></tr>
+    </table>
+  </section>
+</main>
+
+<script src="shared/proto.js"></script>
+<script>
+(function () {
+  // The chip links are written for pages one folder down; fix them for this page.
+  JV.mount();
+  document.querySelectorAll(".proto-chip a").forEach((a) => a.setAttribute("href", a.getAttribute("href").replace("../", "")));
+  document.querySelector('.proto-chip a[href="system.html"]').setAttribute("aria-current", "page");
+  document.querySelector(".site-header").remove(); document.querySelector(".skip").remove();
+
+  const hex = (c) => { const m = c.match(/[\d.]+/g).map(Number); return m; };
+  const lum = ([r, g, b]) => { const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
+  const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+  const PAIRS = [["Text on background", "--text", "--bg"], ["Muted text on background", "--muted", "--bg"], ["Accent text on background", "--accent", "--bg"],
+                 ["Text on alternate", "--text", "--bg-alt"], ["Muted text on alternate", "--muted", "--bg-alt"], ["Accent text on alternate", "--accent", "--bg-alt"],
+                 ["Text on raised", "--text", "--bg-raise"], ["Button label", "--btn-fg", "--btn-bg"], ["Logo gold (decoration)", "--deco", "--bg"]];
+  const FONTS = { a: "Display: Cormorant Garamond, in letter-spaced capitals with italic lower-case for the emotional word. Text: Hanken Grotesk.",
+                  b: "Display: Newsreader Light, in sentence case with italics. Text: DM Sans.",
+                  c: "Display: Marcellus, an inscriptional capital face (one weight, no italic; emphasis is by gold). Text: Mulish." };
+  const probe = document.createElement("i"); document.body.appendChild(probe);
+  const resolve = (v) => { probe.style.color = `var(${v})`; return hex(getComputedStyle(probe).color); };
+  function paint() {
+    const t = document.documentElement.dataset.theme;
+    document.getElementById("pairs").innerHTML = PAIRS.map(([name, f, b]) => {
+      let bg = resolve(b), fg = resolve(f);
+      if (b === "--btn-bg" && getComputedStyle(probe).color.includes("0)")) bg = resolve("--bg");
+      if (bg.length > 3 && bg[3] === 0) bg = resolve("--bg");
+      const r = ratio(fg, bg), deco = f === "--deco";
+      const verdict = deco ? (r >= 4.5 ? "also passes as text" : "decoration only") : r >= 4.5 ? "AA" : r >= 3 ? "AA large text only" : "fails";
+      return `<div class="pair-cell" style="background:rgb(${bg.slice(0,3)});color:rgb(${fg.slice(0,3)})"><b>${name}</b><small><span>${f.slice(2)} on ${b.slice(2)}</span><span class="ok">${r.toFixed(1)}:1 · ${verdict}</span></small></div>`;
+    }).join("");
+    document.getElementById("fonts").textContent = FONTS[t];
+    const steps = [["step-7", "Four generations"], ["step-6", "One community"], ["step-5", "A lifetime of happiness"], ["step-4", "Independent villas"], ["step-3", "Where neighbours become family"], ["step-2", "Live well. Age gracefully."], ["step-1", "Where families grow, generations connect and memories last forever."], ["step-0", "Imagine waking up to greenery, enjoying morning coffee in your private garden."], ["step-m1", "BOOK A PRIVATE SITE VISIT"], ["step-m2", "ARTIST'S IMPRESSION"]];
+    document.getElementById("scale").innerHTML = steps.map(([s, txt], i) => `<div><code>--${s}</code><span class="${i < 6 ? "display" : ""}" style="font-size:var(--${s})">${txt}</span></div>`).join("");
+  }
+  document.getElementById("motion").innerHTML = [["Micro · 180 ms", "180ms", "var(--ease-out-soft)"], ["UI · 420 ms", "420ms", "var(--ease-out)"], ["Reveal · 1000 ms", "1000ms", "var(--ease-out)"], ["Cinematic · 1500 ms", "1500ms", "var(--ease-out)"], ["Wipe · 1500 ms", "1500ms", "var(--ease-in-out)"]]
+    .map(([n, t, e]) => `<div><span>${n}</span><button class="track" style="--t:${t};--e:${e}" aria-label="Play ${n}"><i class="dot"></i></button></div>`).join("");
+  document.querySelectorAll(".track").forEach((b) => b.addEventListener("click", () => { b.classList.remove("play"); void b.offsetWidth; b.classList.add("play"); }));
+  document.querySelectorAll("[data-set]").forEach((b) => b.addEventListener("click", () => {
+    document.documentElement.dataset.theme = b.dataset.set;
+    document.querySelectorAll("[data-set]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    requestAnimationFrame(paint);
+  }));
+  const want = new URLSearchParams(location.search).get("theme");
+  if (want && "abc".includes(want)) document.querySelector(`[data-set="${want}"]`).click(); else paint();
+  document.querySelectorAll("[data-reveal], .lines").forEach((e) => e.classList.add("in"));
+})();
+</script>
+</body>
+</html>

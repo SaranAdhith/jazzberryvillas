@@ -1,0 +1,184 @@
+{
+  "_note": "Villas: brochure text is verbatim. Room names and dimensions under 'rooms' are read from the floor-plan drawings themselves (brochure p21-p22), not from the brochure's text. The brochure says dimensions, layouts and finishes are indicative and subject to approvals. CLIENT TO CONFIRM that room dimensions may be published as text.",
+  "intro": {
+    "eyebrow": "Your villa. Your garden. Your legacy.",
+    "title": "Independent villas",
+    "lede": "Imagine waking up to greenery, enjoying morning coffee in your private garden and spending peaceful evenings in your own outdoor space.",
+    "points": [
+      "Independent homes with an exclusive identity",
+      "Contemporary architecture and elegant elevations",
+      "Private outdoor spaces and landscaped gardens",
+      "Spacious family living areas",
+      "Room for multi-generational living",
+      "Peaceful surroundings and a community atmosphere",
+      "An enduring property to pass on to future generations"
+    ],
+    "statement": "A villa is where family traditions begin, children grow up and generations create their own stories.",
+    "image": "images/villas/villa-dusk-two-storey.jpg",
+    "_source": "brochure p6"
+  },
+  "designs": {
+    "eyebrow": "Contemporary villa architecture",
+    "title": "Villa designs",
+    "body": "Stone, timber and textured finishes, deep sunshades, covered car porches and landscaped frontage give each villa a distinctive identity.",
+    "images": ["images/villas/villa-stone-timber-single-storey.jpg", "images/villas/villa-two-storey-day.jpg"],
+    "_source": "brochure p20"
+  },
+  "plansCaveat": "Illustrative plans. Dimensions, layouts and finishes are indicative and subject to approvals.",
+  "types": [
+    {
+      "key": "east-facing",
+      "title": "East-facing villa",
+      "summary": "Four bedrooms with dressing areas, a central courtyard, a family lounge and generous outdoor spaces.",
+      "bedrooms": 4,
+      "floors": 2,
+      "carParking": 3,
+      "builtUpArea": null,
+      "plotSize": null,
+      "price": null,
+      "frontage": "36 ft road on the east side (read from the plan: the compass shows north to the right, the road runs along the bottom edge)",
+      "plans": [
+        {
+          "floor": "Ground floor",
+          "image": "images/plans/east-facing-ground-floor.jpg",
+          "text": "Sit-out, living hall, family living, dining, kitchen with utility and store, two bedrooms with dressing rooms, pooja, courtyard and three-car parking.",
+          "rooms": [
+            { "name": "Sit-out", "size": "11'0\" × 16'0\"" },
+            { "name": "Living hall", "size": "17'0\" × 16'0\"" },
+            { "name": "Family", "size": "22'0\" × 16'0\"" },
+            { "name": "Dining", "size": "16'0\" × 16'9\"" },
+            { "name": "Kitchen", "size": "16'0\" × 16'0\"" },
+            { "name": "Utility", "size": "10'0\" × 6'0\"" },
+            { "name": "Store", "size": null },
+            { "name": "Courtyard", "size": null },
+            { "name": "Pooja", "size": null },
+            { "name": "Bedroom 1", "size": "16'0\" × 22'0\"" },
+            { "name": "Dress (Bedroom 1)", "size": "10'0\" × 9'6\"" },
+            { "name": "Toilet (Bedroom 1)", "size": "10'0\" × 6'0\"" },
+            { "name": "Bedroom 2", "size": "22'0\" × 16'0\"" },
+            { "name": "Dress (Bedroom 2)", "size": null },
+            { "name": "Toilet (Bedroom 2)", "size": "8'0\" × 10'3\"" },
+            { "name": "Common toilet", "size": "5'3\" × 10'3\"" },
+            { "name": "Outer deck", "size": null },
+            { "name": "Car parking (three cars)", "size": "30'0\" × 20'0\"" },
+            { "name": "Lawns", "size": null },
+            { "name": "Outer toilet", "size": null }
+          ]
+        },
+        {
+          "floor": "First floor",
+          "image": "images/plans/east-facing-first-floor.jpg",
+          "text": "Two further bedrooms with dressing rooms, a family lounge, covered balcony and open terrace.",
+          "rooms": [
+            { "name": "Bedroom 3", "size": "20'0\" × 16'0\"" },
+            { "name": "Dress (Bedroom 3)", "size": "11'3\" × 16'0\"" },
+            { "name": "Toilet (Bedroom 3)", "size": "8'0\" × 16'0\"" },
+            { "name": "Bedroom 4", "size": "16'0\" × 22'0\"" },
+            { "name": "Dress (Bedroom 4)", "size": null },
+            { "name": "Toilet (Bedroom 4)", "size": "10'3\" × 8'0\"" },
+            { "name": "Family lounge", "size": "16'6\" × 22'3\"" },
+            { "name": "Covered balcony", "size": "17'6\" × 22'0\"" },
+            { "name": "Open terrace", "size": null }
+          ]
+        }
+      ],
+      "_dataIssues": [
+        "The plan image spells the sit-out as 'Sirout' (ground floor). The image text cannot be edited; the website's own room list uses 'Sit-out'.",
+        "Labels inside the dark toilets are low-contrast and partly hard to read; the three toilet sizes on the ground floor should be checked against the architect's drawing."
+      ],
+      "_source": "brochure p21 (text and plan images)"
+    },
+    {
+      "key": "north-facing",
+      "title": "North-facing villa",
+      "summary": null,
+      "bedrooms": 4,
+      "floors": 2,
+      "carParking": 3,
+      "builtUpArea": null,
+      "plotSize": null,
+      "price": null,
+      "frontage": "A corner plot: 36 ft road on the north side and a second 36 ft road on the west side (read from the plan: the compass shows north pointing down)",
+      "plans": [
+        {
+          "floor": "Ground floor",
+          "image": "images/plans/north-facing-ground-floor.jpg",
+          "text": null,
+          "rooms": [
+            { "name": "Sit-out", "size": "16'0\" × 11'0\"" },
+            { "name": "Living hall", "size": "16'0\" × 17'0\"" },
+            { "name": "Family", "size": "16'0\" × 22'0\"" },
+            { "name": "Dining", "size": "16'9\" × 16'0\"" },
+            { "name": "Kitchen", "size": "16'0\" × 16'0\"" },
+            { "name": "Utility", "size": "6'0\" × 10'0\"" },
+            { "name": "Store", "size": null },
+            { "name": "Courtyard", "size": null },
+            { "name": "Pooja", "size": null },
+            { "name": "Bedroom 1", "size": "22'0\" × 16'0\"" },
+            { "name": "Dress (Bedroom 1)", "size": "9'6\" × 10'0\"" },
+            { "name": "Toilet (Bedroom 1)", "size": "6'0\" × 10'0\"" },
+            { "name": "Bedroom 2", "size": "16'0\" × 22'0\"" },
+            { "name": "Dress (Bedroom 2)", "size": null },
+            { "name": "Toilet (Bedroom 2)", "size": "10'3\" × 8'0\"" },
+            { "name": "Common toilet", "size": "10'3\" × 5'3\"" },
+            { "name": "Outer deck", "size": null },
+            { "name": "Car parking (three cars)", "size": "30'0\" × 20'0\"" },
+            { "name": "Lawns", "size": null },
+            { "name": "Outer toilet", "size": null }
+          ]
+        },
+        {
+          "floor": "First floor",
+          "image": "images/plans/north-facing-first-floor.jpg",
+          "text": null,
+          "rooms": [
+            { "name": "Bedroom 3", "size": "20'0\" × 16'0\"" },
+            { "name": "Dress (Bedroom 3)", "size": "11'3\" × 16'0\"" },
+            { "name": "Toilet (Bedroom 3)", "size": "8'0\" × 16'0\"" },
+            { "name": "Bedroom 4", "size": "16'0\" × 22'0\"" },
+            { "name": "Dress (Bedroom 4)", "size": null },
+            { "name": "Toilet (Bedroom 4)", "size": "10'3\" × 8'0\"" },
+            { "name": "Family lounge", "size": "16'6\" × 22'3\"" },
+            { "name": "Covered balcony", "size": "17'6\" × 22'0\"" },
+            { "name": "Open terrace", "size": null }
+          ]
+        }
+      ],
+      "_dataIssues": [
+        "The brochure gives this villa a title and two plan images but no written description or room list. 'summary' and 'text' are null: CLIENT TO SUPPLY, or approve reusing the east-facing wording, since the plan shows the same rooms rotated.",
+        "'Sirout' appears in this plan image as well.",
+        "The plan shows roads on two sides (a corner plot). Confirm whether the north-facing type is only offered on corner plots."
+      ],
+      "_source": "brochure p22 (plan images only)"
+    },
+    {
+      "key": "single-level",
+      "title": "Single-level villa concept",
+      "eyebrow": "Another way to live",
+      "summary": "A wide, single-storey home that opens to gardens on every side.",
+      "bedrooms": null,
+      "floors": 1,
+      "carParking": 3,
+      "builtUpArea": null,
+      "plotSize": null,
+      "price": null,
+      "points": [
+        "Bedrooms clustered in a quiet wing",
+        "Open living, dining and kitchen",
+        "Covered parking for three cars",
+        "Pool deck and terrace, where provided",
+        "Garden pathways and planting along the plot edges"
+      ],
+      "plans": [
+        { "floor": "Concept plan", "image": "images/plans/single-level-concept.jpg", "text": null, "rooms": [] }
+      ],
+      "caveat": "Concept illustration. Not a layout plan.",
+      "_dataIssues": [
+        "The plan image is only 498 × 1130 px and has no room labels, compass or dimensions. It can be shown small, never zoomed.",
+        "The drawing shows two furnished bedrooms and one unfurnished room; the bedroom count is not stated, so 'bedrooms' is null.",
+        "The brochure says 'covered parking', but the drawing shows three cars on an open paved court."
+      ],
+      "_source": "brochure p23"
+    }
+  ]
+}

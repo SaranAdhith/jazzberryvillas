@@ -1,0 +1,115 @@
+/* Opening scene, modelled on the Cliff Resort reference:
+   a full-screen photograph, a kicker with a drawn rule, a giant italic serif headline, copy on the right.
+   With motion: the scene is pinned for two screens, the photo slowly pushes in, the headline lifts away
+   and a centred statement ("landing") takes over. Without motion: the statement sits below as its own block. */
+.opening { position: relative; background: var(--color-grove-deep); color: #fff; }
+.stage { position: relative; height: 100vh; height: 100svh; min-height: 34rem; overflow: hidden; }
+.media { position: absolute; inset: 0; }
+.media img { will-change: transform; }
+.shade { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: rgb(14 20 16 / 0.35); opacity: 0; }
+
+.hero {
+  position: absolute; inset: 0; z-index: 2; display: grid; align-content: start;
+  padding-top: clamp(6.5rem, 17vh, 11.5rem); will-change: opacity, transform;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(104deg, rgb(14 20 16 / 0.6) 0%, rgb(14 20 16 / 0.3) 38%, rgb(14 20 16 / 0) 66%),
+    linear-gradient(270deg, rgb(14 20 16 / 0.62) 0%, rgb(14 20 16 / 0.3) 30%, rgb(14 20 16 / 0) 52%),
+    linear-gradient(rgb(14 20 16 / 0.5) 0%, rgb(14 20 16 / 0) 48%),
+    linear-gradient(0deg, rgb(14 20 16 / 0.45) 0%, rgb(14 20 16 / 0) 30%);
+}
+.eyebrow {
+  display: flex; align-items: center; gap: clamp(1rem, 2vw, 1.75rem);
+  font-size: clamp(0.95rem, 1.5vw, 1.35rem); letter-spacing: 0.01em; text-shadow: 0 1px 18px rgb(14 20 16 / 0.4);
+}
+.rule { display: block; flex: 1 1 0%; max-width: clamp(6rem, 28vw, 26rem); height: 1px; background: rgb(255 255 255 / 0.75); transform-origin: 0 50%; }
+.row {
+  display: grid; grid-template-columns: auto minmax(0, 34ch); align-items: end; justify-content: space-between;
+  gap: clamp(1.5rem, 7vw, 7.5rem); margin-top: clamp(0.25rem, 1vh, 0.75rem);
+}
+.title {
+  font-family: var(--font-display-italic); font-style: italic; font-weight: 400; letter-spacing: -0.015em;
+  font-size: clamp(3.5rem, 10.5vw, 10rem); line-height: 0.92; text-shadow: 0 2px 40px rgb(14 20 16 / 0.35);
+}
+.lede {
+  justify-self: end; max-width: 32ch; text-align: right; font-size: var(--text-step-0); line-height: 1.5;
+  padding-bottom: clamp(0.5rem, 2vh, 1.25rem); text-shadow: 0 1px 3px rgb(14 20 16 / 0.5), 0 1px 20px rgb(14 20 16 / 0.5);
+}
+.cue {
+  position: absolute; left: 50%; bottom: clamp(1.25rem, 4vh, 2.5rem); z-index: 3; transform: translateX(-50%);
+  display: grid; justify-items: center; gap: 0.6rem; font-size: var(--text-step-m2); letter-spacing: 0.24em; text-transform: uppercase;
+  color: rgb(255 255 255 / 0.8);
+}
+.cue i { display: block; width: 1px; height: 2.75rem; background: linear-gradient(rgb(255 255 255 / 0.8), rgb(255 255 255 / 0)); transform-origin: top; }
+@keyframes cue { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+:global(.motion) .cue i { animation: cue 2.4s var(--ease-in-out-cubic) infinite; }
+
+.landing {
+  position: relative; z-index: 2; display: grid; justify-items: center; align-content: center; text-align: center;
+  padding: clamp(5rem, 14vh, 9rem) var(--page-margin);
+}
+.landing::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: radial-gradient(118% 76% at 50% 42%, rgb(14 20 16 / 0.5) 0%, rgb(14 20 16 / 0.25) 46%, rgb(14 20 16 / 0) 78%);
+}
+.landingTitle {
+  max-width: 17ch; font-family: var(--font-sans); font-weight: 300; letter-spacing: -0.015em;
+  font-size: clamp(2.1rem, 5.6vw, 5.4rem); line-height: 1.16; text-shadow: 0 2px 34px rgb(14 20 16 / 0.4);
+}
+.accent { font-family: var(--font-display-italic); font-style: italic; font-weight: 400; letter-spacing: 0; color: var(--color-amber); }
+.landingSub { max-width: 46ch; margin-top: clamp(1rem, 2.4vh, 1.75rem); font-size: clamp(1rem, 1.35vw, 1.2rem); line-height: 1.5; text-shadow: 0 1px 3px rgb(14 20 16 / 0.5), 0 1px 20px rgb(14 20 16 / 0.5); }
+.pill {
+  margin-top: clamp(1.5rem, 3.4vh, 2.5rem); display: inline-flex; align-items: center; gap: 0.75rem; min-height: 3rem;
+  padding: 0.85rem 1.6rem; border-radius: 999px; background: #fff; color: var(--color-laterite);
+  font-family: var(--font-ui); font-size: var(--text-step-m1); font-weight: 600; letter-spacing: 0.02em;
+  transition: transform 0.4s var(--ease-out-expo), background-color 0.4s;
+}
+.pill:hover { transform: translateY(-2px); background: var(--color-amber); }
+
+/* With motion: tall section, sticky stage, landing overlays the stage */
+:global(.motion) .opening.scene { height: 300vh; height: 300svh; }
+:global(.motion) .opening.scene .stage { position: sticky; top: 0; }
+:global(.motion) .opening.scene .landing { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+:global(.motion) .opening.scene .landing > * { opacity: 0; transform: translateY(22px); transition: opacity 0.9s var(--ease-out-expo), transform 1s var(--ease-out-expo); }
+:global(.motion) .opening.scene .landing.on { opacity: 1; pointer-events: auto; }
+:global(.motion) .opening.scene .landing.on > * { opacity: 1; transform: none; }
+:global(.motion) .opening.scene .landing.on > :nth-child(2) { transition-delay: 0.14s; }
+:global(.motion) .opening.scene .landing.on > :nth-child(3) { transition-delay: 0.28s; }
+
+/* Entrance (pure CSS so the headline paints straight away) */
+@keyframes ruleIn { from { transform: scaleX(0); opacity: 0; } }
+:global(.motion) .rule { animation: ruleIn 1.2s var(--ease-out-expo) 0.7s backwards; }
+:global(html[data-intro="play"]) .opening *, :global(html[data-curtain="on"]) .opening * { animation-play-state: paused !important; }
+
+@media (max-width: 56rem) {
+  .row { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .lede { justify-self: start; text-align: left; padding-bottom: 0; }
+}
+
+.tag { position: absolute; right: var(--page-margin); bottom: clamp(1.25rem, 4vh, 2.5rem); z-index: 3; font-size: 0.625rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgb(255 255 255 / 0.85); text-shadow: 0 1px 8px rgb(14 20 16 / 0.6); }
+
+/* Centred placement of the opening words (the one in use) */
+.top {}
+.center .hero { align-content: center; padding-top: var(--header-h); text-align: center; }
+.center .hero::before { background: radial-gradient(70% 55% at 50% 55%, rgb(14 20 16 / 0.72) 0%, rgb(14 20 16 / 0.5) 55%, rgb(14 20 16 / 0.28) 100%), linear-gradient(rgb(14 20 16 / 0.45) 0%, rgb(14 20 16 / 0) 30%); }
+.center .eyebrow { justify-content: center; font-size: var(--text-step-m1); letter-spacing: 0.3em; text-transform: uppercase; }
+.center .rule { display: none; }
+.center .row { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: clamp(1rem, 3vh, 1.75rem); margin-top: clamp(0.75rem, 2vh, 1.25rem); }
+.center .title { font-size: clamp(2.9rem, 8.4vw, 8rem); line-height: 0.98; }
+.center .lede { justify-self: center; text-align: center; max-width: 40ch; padding-bottom: 0; font-size: var(--text-step-1); }
+
+
+/* Phones: a shorter opening scroll, so the first real content arrives sooner */
+@media (max-width: 47.99rem) {
+  :global(.motion) .opening.scene { height: 200vh; height: 200svh; }
+  .center .title { font-size: clamp(2.6rem, 12.2vw, 4rem); }
+  .center .lede { font-size: var(--text-step-0); max-width: 30ch; }
+}
+@media (max-width: 47.99rem) {
+  .center .title { line-height: 1.08; }
+  .center .row { gap: 1.5rem; margin-top: 1rem; }
+  .center .lede { line-height: 1.65; }
+  .center .eyebrow { letter-spacing: 0.24em; }
+}

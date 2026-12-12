@@ -1,0 +1,91 @@
+{
+  "_note": "Site-wide brand, contact and compliance data for jazzberryvillas.in. Every value comes from Jazzberry_Villas_brochure.pdf (page given in _source). null means the brochure does not say, or shows a placeholder: the website hides that element until the client supplies it. Never fill a null with a guess.",
+  "brand": {
+    "name": "JAZZBERRY VILLAS",
+    "descriptor": "Wellness Community",
+    "positioning": "An Iconic Living Zone",
+    "offer": ["Luxury Villas", "Residential Plots", "Farm Land"],
+    "motto": ["Live", "Grow", "Thrive"],
+    "masterLine": ["Four Generations.", "One Community.", "A Lifetime of Happiness."],
+    "subLine": "Where families grow, generations connect and memories last forever.",
+    "promise": ["A home for today.", "A community for tomorrow.", "A legacy for generations."],
+    "promiseLine": "Where every home has a story, every generation has a place and every moment becomes a memory.",
+    "logo": {
+      "badge": "images/brand/logo-badge.jpg",
+      "vector": null,
+      "_issue": "The only logo supplied is a 2090 x 2050 raster badge that contains a family illustration. It does not work at header or favicon size. A typographic wordmark will be built for the header; CLIENT TO SUPPLY a vector logo."
+    },
+    "_source": "brochure p1, p26, p28, p30"
+  },
+  "promoter": {
+    "name": "Cholan Properties",
+    "website": "https://www.cholanproperties.in",
+    "endorsementLine": null,
+    "_note": "The brochure never names the promoter in words. The link to Cholan Properties rests on the brochure's contact email (cholanpropertiesindia@gmail.com) and on the Cholan site, which lists JAZZBERRY (Avinashi) as its third wellness community. CLIENT TO CONFIRM the wording, e.g. 'A Cholan Properties community'.",
+    "_source": "brochure p29; Cholan Properties/content/wellness.json"
+  },
+  "location": {
+    "line": "Avinashi, Coimbatore to Salem NH",
+    "locality": "Avinashi",
+    "highway": "Coimbatore to Salem National Highway",
+    "district": null,
+    "state": "Tamil Nadu",
+    "pincode": null,
+    "coordinates": null,
+    "mapsUrl": null,
+    "_note": "The brochure gives no address, pincode, map pin or distances. The Cholan site writes 'Avinashi, Tiruppur'. CLIENT TO CONFIRM the district and supply a Google Maps pin.",
+    "_source": "brochure p1, p3, p29, p30"
+  },
+  "contact": {
+    "salesName": null,
+    "phones": [],
+    "primaryPhone": null,
+    "whatsappNumber": null,
+    "email": "cholanpropertiesindia@gmail.com",
+    "website": "jazzberryvillas.in",
+    "_issue": "Brochure p29 prints the sales contact as the placeholder '[NAME AND PHONE]'. No phone or WhatsApp number exists anywhere in the brochure. Do not borrow Cholan Properties' numbers without the client's confirmation. Note: this email differs from the one on cholanproperties.in (cholanproperties.in@gmail.com).",
+    "_source": "brochure p29, p30"
+  },
+  "social": {
+    "handle": "@jazzberryvillas",
+    "claimed": ["Instagram", "Facebook", "Twitter / X", "LinkedIn", "YouTube", "WhatsApp"],
+    "links": [],
+    "_issue": "The brochure lists the same handle 'jazzberryvillas' for six platforms, with no URLs. None has been checked. 'WhatsApp: jazzberryvillas' is not a usable WhatsApp contact (WhatsApp needs a phone number or a channel link). Only confirmed, live accounts go in 'links'.",
+    "_source": "brochure p29, p30"
+  },
+  "rera": {
+    "number": null,
+    "authorityUrl": null,
+    "_issue": "Brochure p29 prints '[REGISTRATION NUMBER AND AUTHORITY WEBSITE]'. LAUNCH BLOCKER: the site must not go public until the client supplies this or confirms in writing that registration is not required.",
+    "_source": "brochure p29"
+  },
+  "dtcp": { "number": null, "_note": "Not mentioned in the brochure." },
+  "disclaimer": {
+    "short": "Images and illustrations are conceptual and for representation only.",
+    "full": "Images and illustrations are conceptual and for representation only. Amenities and facilities described as envisioned or proposed are subject to the final approved master plan, statutory approvals and applicable regulations. This brochure is not an offer or a contract.",
+    "web": "Images and illustrations are conceptual and for representation only. Amenities and facilities described as envisioned or proposed are subject to the final approved master plan, statutory approvals and applicable regulations. This website is not an offer or a contract.",
+    "_note": "'full' is verbatim from the brochure. 'web' is the same text with 'This website' in place of 'This brochure', and is what the site shows: CLIENT / LEGAL TO APPROVE the wording.",
+    "_source": "brochure p30"
+  },
+  "calls": {
+    "primary": "Enquire today",
+    "secondary": "Book your dream home",
+    "closingTitle": "Your next chapter begins here",
+    "closingLine": "Come with your dreams. Choose your home. Become part of a community.",
+    "signOff": "Make JAZZBERRY VILLAS your family's address for generations to come.",
+    "backCover": ["A lifetime of happiness", "begins here"],
+    "_note": "'Book your dream home' is the brochure's phrase. Taking bookings before RERA registration may be restricted, so the proposed site action is 'Book a private site visit'. CLIENT TO CONFIRM.",
+    "_source": "brochure p29, p30"
+  },
+  "imageLabels": {
+    "artists-impression": "Artist's impression",
+    "proposed-facilities": "Proposed facilities",
+    "illustration": "Illustration",
+    "illustrative-not-a-layout-plan": "Illustrative, not a layout plan",
+    "illustrative-master-plan": "Illustrative master plan",
+    "illustrative-floor-plan": "Illustrative floor plans",
+    "concept-illustration": "Concept illustration",
+    "_note": "The exact labels the brochure prints in its page footers. Every image on the site carries the label recorded for it in images/_manifest.json.",
+    "_source": "brochure page footers, p6-p26"
+  }
+}

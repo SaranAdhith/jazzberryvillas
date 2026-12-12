@@ -1,0 +1,373 @@
+{
+  "_note": "Master plan. Text is verbatim from brochure p17. 'observed' records what the plan drawing itself shows; it is illustrative and not to scale, so nothing in 'observed' is a measurement. The plots list is a ready slot for real data: every field is null until the client supplies it.",
+  "eyebrow": "The master plan",
+  "title": "A thoughtfully planned community",
+  "body": "Thirty-six residential plots arranged along a 36 ft internal road and 30 ft cross roads, with an entrance from the main road and a dedicated amenity zone.",
+  "points": [
+    "36 residential plots with wide internal roads",
+    "Entrance and gate area directly off the main road",
+    "Proposed amenity zone with clubhouse, swimming and leisure area, sports turf and children's play area",
+    "Green buffers and tree-lined edges around the community"
+  ],
+  "caveat": "Illustrative layout. Not to scale. Subject to the final approved master plan.",
+  "image": "images/plans/master-plan.jpg",
+  "facts": {
+    "totalPlots": 36,
+    "internalRoadFt": 36,
+    "crossRoadFt": 30,
+    "totalArea": null,
+    "plotSizeRange": null,
+    "openSpaceReservation": null
+  },
+  "observed": {
+    "labels": [
+      "36 FT ROAD (twice, along the spine)",
+      "30 FT ROAD (seven cross-road labels)",
+      "MAIN ROAD (right-hand edge)",
+      "Plot numbers 1 to 36"
+    ],
+    "layout": "One 36 ft spine road runs across the site from a gate on the main road (right-hand edge). 30 ft cross roads branch off it on both sides. Plots 1 to 4 sit nearest the main road; plots 31 to 36 sit on the far side.",
+    "amenityZone": "Outlined in yellow along the top edge, between plot 30 and plot 10: two roofed buildings, a freeform pool, a green sports pitch and play areas. The yellow outline continues as a narrow strip along the top boundary to the main road, with three small roofed structures on it.",
+    "entrance": "A gate where the 36 ft road meets the main road, with a small yellow-outlined strip beside plot 3.",
+    "other": "Plots are unequal in size. A small building is drawn on plot 33. Trees line the boundary and the roads.",
+    "missing": [
+      "north arrow",
+      "scale",
+      "plot dimensions and areas",
+      "survey or layout approval number",
+      "which plots are villas, plots or farm land"
+    ]
+  },
+  "plots": [
+    {
+      "plotNo": "1",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "2",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "3",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "4",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "5",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "6",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "7",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "8",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "9",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "10",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "11",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "12",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "13",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "14",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "15",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "16",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "17",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "18",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "19",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "20",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "21",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "22",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "23",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "24",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "25",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "26",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "27",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "28",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "29",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "30",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "31",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "32",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "33",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "34",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "35",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    },
+    {
+      "plotNo": "36",
+      "status": null,
+      "area": null,
+      "areaUnit": null,
+      "facing": null,
+      "type": null,
+      "price": null
+    }
+  ],
+  "_dataIssues": [
+    "The master plan shows only 36 residential plots. The brochure also offers 'farm land' and 'farm living' (p1, p16, p24, p26) but the plan shows no farm parcels. CLIENT TO EXPLAIN where farm land is.",
+    "The brochure does not say how many of the 36 plots carry villas and how many are sold as open plots.",
+    "The floor plans (p21, p22) label villa frontages '36' Road', but on the master plan most plots front the 30 ft cross roads. Confirm which plots take which villa type."
+  ],
+  "_source": "brochure p17"
+}

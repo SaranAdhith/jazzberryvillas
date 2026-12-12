@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-IN" data-theme="b">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>B · Daybreak — Jazzberry Villas prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/street-morning-walk.jpg">
+<link rel="stylesheet" href="../shared/tokens.css"><link rel="stylesheet" href="../shared/base.css"><link rel="stylesheet" href="style.css">
+</head>
+<body data-proto="b" id="top">
+<main id="main">
+  <!-- Framed hero: the render sits in a frame at a size it can carry, never stretched full-screen. -->
+  <section class="hero" data-hero data-scene="enter" data-rest="0.5" aria-labelledby="hero-t">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-reveal><span class="no">01</span>An iconic living zone</p>
+        <h1 id="hero-t" class="display lines" data-lines>Four generations.|<em>One community.</em>|A lifetime of happiness.</h1>
+        <p class="lede" data-reveal style="--d:650ms">Where families grow, generations connect and memories last forever.</p>
+        <div class="hero-actions" data-reveal style="--d:800ms">
+          <a class="btn" href="#enquire">Book a private site visit <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="link" href="#generations">Discover the community</a>
+        </div>
+      </div>
+
+      <div class="hero-frame">
+        <span class="keyline" aria-hidden="true"></span>
+        <figure class="frame-main">
+          <div class="media"><img src="../assets/street-morning-walk.jpg" alt="Artist's impression of a tree-lined street at Jazzberry Villas in morning light, with a resident walking past contemporary villas" width="1672" height="941" fetchpriority="high"><span class="tag">Artist's impression</span></div>
+        </figure>
+        <figure class="frame-inset">
+          <div class="media"><img src="../assets/street-elderly-couple-cyclist.jpg" alt="Artist's impression of an elderly couple walking along a tree-lined street as a cyclist passes" width="1672" height="941"></div>
+        </figure>
+        <p class="seal" aria-hidden="true"><span>Live</span><span>Grow</span><span>Thrive</span></p>
+      </div>
+    </div>
+
+    <dl class="wrap hero-strip" data-reveal style="--d:950ms">
+      <div><dt>Location</dt><dd>Avinashi, Coimbatore to Salem NH</dd></div>
+      <div><dt>Homes</dt><dd>Luxury villas · Residential plots · Farm land</dd></div>
+      <div><dt>Master plan</dt><dd>36 residential plots, 36 ft internal road</dd></div>
+    </dl>
+  </section>
+
+  <!-- A wide band that opens as it enters: the only scroll-linked scene in this direction. -->
+  <section class="band" data-scene="enter" data-rest="1" aria-label="The entrance">
+    <figure class="band-media">
+      <img src="../assets/entrance-arrival-court.jpg" alt="Artist's impression of the entrance: a paved avenue leading to a timber-roofed arrival court with a water feature and palms" width="1280" height="544" loading="lazy">
+      <figcaption><span class="label">A grand arrival</span><span class="label">Artist's impression</span></figcaption>
+    </figure>
+  </section>
+</main>
+
+<script src="../shared/proto.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

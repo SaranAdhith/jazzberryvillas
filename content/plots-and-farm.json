@@ -1,0 +1,49 @@
+{
+  "_note": "Residential plots and farm living, verbatim from the brochure. Both brochure images are flat illustrations, not views of the site.",
+  "plots": {
+    "eyebrow": "Your land. Your vision. Your future.",
+    "title": "Residential plots",
+    "lede": "Create a home around your family's needs, preferences and future plans, subject to the applicable development approvals and building regulations.",
+    "points": [
+      "Freedom to design your dream home",
+      "Flexibility in construction planning",
+      "Room to create a multi-generational residence",
+      "Access to the wider community environment",
+      "Long-term property ownership",
+      "Potential for future appreciation, subject to market conditions"
+    ],
+    "statement": "Build today. Enjoy tomorrow. Create a legacy for generations.",
+    "image": "images/illustrations/plots-grid.jpg",
+    "label": "illustrative-not-a-layout-plan",
+    "sizeRange": null,
+    "priceRange": null,
+    "priceUnit": null,
+    "_note": "Keep both qualifiers: 'subject to the applicable development approvals and building regulations' and 'subject to market conditions'.",
+    "_source": "brochure p15"
+  },
+  "farm": {
+    "publish": true,
+    "_publishNote": "Set to false to hide the farm living chapter everywhere on the site until the client explains where the farm land is.",
+    "eyebrow": "More nature. More freedom.",
+    "title": "Farm living",
+    "lede": "Imagine a peaceful piece of land surrounded by greenery, where mornings begin with birdsong and evenings end with sunsets.",
+    "points": [
+      "Green and open surroundings",
+      "Kitchen gardens and fruit trees",
+      "Nature-oriented family recreation",
+      "Peaceful weekend retreats",
+      "Outdoor activities and family gatherings",
+      "A connection with agriculture and natural living",
+      "An opportunity to create a countryside home"
+    ],
+    "statement": "Own a piece of nature. Create a lifetime of memories.",
+    "image": "images/illustrations/farm-landscape.jpg",
+    "label": "illustration",
+    "sizeRange": null,
+    "priceRange": null,
+    "_dataIssues": [
+      "Farm land does not appear on the master plan (p17), which shows 36 residential plots only. The brochure gives no size, count, location or land classification for farm parcels. CLIENT TO EXPLAIN before this chapter is published."
+    ],
+    "_source": "brochure p16"
+  }
+}

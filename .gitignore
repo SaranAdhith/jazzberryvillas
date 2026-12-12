@@ -1,0 +1,10 @@
+node_modules
+.next
+.next-review
+public/media
+public/og
+src/generated
+.env*.local
+tsconfig.tsbuildinfo
+next-env.d.ts
+.DS_Store

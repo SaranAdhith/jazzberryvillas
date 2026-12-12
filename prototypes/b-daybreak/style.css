@@ -1,0 +1,45 @@
+/* B · Daybreak — morning light on ivory. The daylight edition: calm, editorial, framed. */
+.hero { padding-top: calc(var(--header-h) + var(--space-l)); padding-bottom: var(--space-l); min-height: 100svh; display: grid; align-content: space-between; gap: var(--space-xl); --p: 0.5;
+  background: radial-gradient(90% 70% at 85% 10%, #FBF4E2 0%, transparent 60%), var(--bg); }
+.hero-grid { display: grid; gap: var(--space-xl); align-items: center; }
+@media (min-width: 64rem) { .hero-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(3rem, 7vw, 7rem); } }
+
+.hero-copy { display: grid; gap: var(--space-m); justify-items: start; }
+.hero .eyebrow .no { font-family: var(--font-display); font-size: 1.5em; letter-spacing: 0; font-weight: 400; color: var(--text); margin-right: -0.2em; }
+.hero h1 { font-size: var(--step-6); font-weight: 300; }
+.hero h1 em { font-weight: 300; }
+.hero h1 .line-mask:last-of-type > span { font-size: 0.5em; letter-spacing: 0; color: var(--muted); padding-top: 0.5em; font-style: italic; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-s) var(--space-m); align-items: center; margin-top: var(--space-xs); }
+
+/* The frame */
+.hero-frame { position: relative; justify-self: center; width: min(100%, 31rem); margin-bottom: 3rem; }
+.frame-main .media { aspect-ratio: 4 / 5; border-radius: 22rem 22rem 4px 4px / 14rem 14rem 4px 4px; border-radius: 4px; }
+.frame-main img { object-position: 30% 50%; transform: scale(calc(1.16 - var(--p) * 0.14)); will-change: transform; }
+.frame-main .tag { left: auto; right: 0.9rem; }
+.keyline { position: absolute; inset: -0.9rem 0.9rem 0.9rem -0.9rem; border: 1px solid var(--deco); border-radius: 4px; pointer-events: none; }
+.frame-inset { position: absolute; left: clamp(-4.5rem, -6vw, -1.25rem); bottom: -3rem; width: 46%; transform: translateY(calc((0.5 - var(--p)) * 5rem)); will-change: transform; box-shadow: 0 24px 60px -24px rgb(20 36 26 / 0.45); outline: 6px solid var(--bg); }
+.frame-inset .media { aspect-ratio: 5 / 4; }
+.frame-inset img { object-position: 22% 60%; }
+.seal { position: absolute; right: -0.4rem; top: 2.2rem; writing-mode: vertical-rl; display: flex; gap: 1.2em; font-size: 0.6875rem; letter-spacing: 0.34em; text-transform: uppercase; color: var(--accent); font-weight: 600; transform: translateX(100%); padding-left: 0.9rem; }
+.seal span + span::before { content: "·"; margin-bottom: 1.2em; display: inline-block; }
+@media (max-width: 63.99rem) { .seal { display: none; } .hero-frame { width: min(100%, 26rem); } .frame-inset { left: -0.5rem; } .keyline { inset: -0.6rem 0.6rem 0.6rem -0.6rem; } }
+
+/* Entrances: soft, like light arriving */
+.js .hero-frame { opacity: 0; transform: translateY(2rem); transition: opacity 1400ms var(--ease-out-soft) 200ms, transform 1600ms var(--ease-out) 200ms; }
+.js.ready .hero-frame { opacity: 1; transform: none; }
+.js .keyline { clip-path: inset(0 100% 0 0); transition: clip-path 1600ms var(--ease-in-out) 700ms; }
+.js.ready .keyline { clip-path: inset(0); }
+
+.hero-strip { display: grid; gap: var(--space-s); border-top: 1px solid var(--line); padding-top: var(--space-m); }
+.hero-strip dt { font-size: 0.6875rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.hero-strip dd { font-size: var(--step-m1); color: var(--text); margin-top: 0.3rem; }
+@media (min-width: 48rem) { .hero-strip { grid-template-columns: repeat(3, 1fr); gap: var(--gutter); } }
+
+/* Band: opens from an inset frame to the full width as it scrolls in */
+.band { padding-inline: calc(var(--page-margin) * (1 - min(1, var(--p) * 2.2))); --p: 1; }
+.band-media { position: relative; overflow: hidden; }
+.band-media img { width: 100%; aspect-ratio: 1280 / 544; object-fit: cover; transform: scale(calc(1.14 - min(1, var(--p) * 2.2) * 0.14)); will-change: transform; }
+@media (max-width: 47.99rem) { .band-media img { aspect-ratio: 4 / 3; } }
+.band figcaption { display: flex; justify-content: space-between; padding: 0.9rem var(--page-margin) 0; }
+
+.reduced .hero-frame, .reduced .keyline { opacity: 1; transform: none; clip-path: none; transition: none; }

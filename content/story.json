@@ -1,0 +1,75 @@
+{
+  "_note": "The brand story chapters, verbatim from the brochure. Headings and taglines are the client's own words; body copy may be tightened for the web but no claim may be added.",
+  "cover": {
+    "eyebrow": "An iconic living zone",
+    "title": ["Four Generations.", "One Community."],
+    "strap": "A lifetime of happiness",
+    "line": "Where families grow, generations connect and memories last forever.",
+    "place": "Avinashi · Coimbatore to Salem NH",
+    "_source": "brochure p1"
+  },
+  "home": {
+    "eyebrow": "More than a home. A legacy of happiness.",
+    "title": "What makes a house a home?",
+    "body": [
+      "Is it the beauty of its architecture? The comfort of its interiors? The greenery surrounding it? Or the laughter of children, the wisdom of grandparents and the warmth of a family coming together?",
+      "At JAZZBERRY VILLAS, we believe a truly beautiful home is one that brings generations closer."
+    ],
+    "image": "images/community/night-water-reflections.jpg",
+    "_source": "brochure p2"
+  },
+  "vision": {
+    "title": "Our vision",
+    "body": [
+      "Imagine grandparents enjoying peaceful mornings amidst greenery, parents building their dreams, children growing up with friends and nature, and future generations inheriting not just a property, but a lifetime of beautiful memories.",
+      "JAZZBERRY VILLAS is a thoughtfully envisioned residential destination at Avinashi, on the Coimbatore to Salem National Highway, bringing together independent villas, residential plots, farm living and wellness-oriented community spaces."
+    ],
+    "statement": "A place where every generation finds its own space, yet everyone belongs to one extended community.",
+    "image": "images/community/street-elderly-couple-cyclist.jpg",
+    "_imageNote": "The brochure uses a 1100 px crop of this scene (images/community/street-elderly-couple-crop.jpg). The full 1672 px render from p19 is the better file.",
+    "_source": "brochure p3"
+  },
+  "belonging": {
+    "title": ["Different homes.", "One shared belonging."],
+    "line": "Luxury villas, residential plots and farm land under one community identity.",
+    "motto": "Live · Grow · Thrive",
+    "images": ["images/villas/villa-dusk-two-storey.jpg", "images/villas/villa-two-storey-day.jpg"],
+    "_source": "brochure p26"
+  },
+  "investment": {
+    "eyebrow": "An investment in your family's future",
+    "title": ["Real estate gives you ownership.", "A great community gives you belonging."],
+    "body": "A home is among the most meaningful assets a family can own. A well-chosen residential environment offers something more: the opportunity to build relationships, create memories and enjoy a better quality of life.",
+    "listTitle": "JAZZBERRY VILLAS brings together:",
+    "list": [
+      "Residential ownership opportunities",
+      "Multiple home configurations",
+      "Nature-oriented surroundings",
+      "Community and wellness aspirations",
+      "Options for different stages of life",
+      "An opportunity to create a lasting family legacy"
+    ],
+    "close": "Whether you are buying your first home, upgrading your lifestyle, planning retirement, investing for your children or creating a family estate, think beyond four walls.",
+    "statement": "Don't just buy a property. Choose the life you want your family to remember.",
+    "image": "images/villas/villa-stone-timber-single-storey.jpg",
+    "_source": "brochure p27"
+  },
+  "promise": {
+    "eyebrow": "The Jazzberry promise",
+    "lines": ["A home for today.", "A community for tomorrow.", "A legacy for generations."],
+    "master": ["Four generations.", "One community.", "A lifetime of happiness."],
+    "close": "Where every home has a story, every generation has a place and every moment becomes a memory.",
+    "_source": "brochure p28"
+  },
+  "closing": {
+    "title": "Your next chapter begins here",
+    "body": [
+      "Some places offer houses. Some places offer amenities. But a truly exceptional place offers a sense of belonging.",
+      "Discover a residential destination where families can grow together, generations can stay connected, elders can enjoy peaceful living and children can create wonderful childhood memories."
+    ],
+    "statement": "Come with your dreams. Choose your home. Become part of a community.",
+    "signOff": "Make JAZZBERRY VILLAS your family's address for generations to come.",
+    "image": "images/community/entrance-arrival-court.jpg",
+    "_source": "brochure p29"
+  }
+}

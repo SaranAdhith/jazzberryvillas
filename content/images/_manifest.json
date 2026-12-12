@@ -1,0 +1,393 @@
+{
+  "_note": "Every image embedded in Jazzberry_Villas_brochure.pdf, extracted byte-for-byte (no re-encoding). effectiveWidth is a measured estimate of real detail: the smallest width that reproduces the file when scaled back up (38 dB PSNR). A value far below width means the image was enlarged before it went into the brochure.",
+  "source": "Jazzberry_Villas_brochure.pdf",
+  "images": [
+    {
+      "file": "images/brand/logo-badge.jpg",
+      "width": 2090,
+      "height": 2050,
+      "kb": 646,
+      "brochurePages": [
+        1,
+        30
+      ],
+      "pdfXref": 3,
+      "label": "logo",
+      "effectiveWidth": 1672
+    },
+    {
+      "file": "images/community/night-water-reflections.jpg",
+      "width": 2382,
+      "height": 1438,
+      "kb": 224,
+      "brochurePages": [
+        2
+      ],
+      "pdfXref": 5,
+      "label": "artists-impression",
+      "effectiveWidth": 476
+    },
+    {
+      "file": "images/community/street-elderly-couple-crop.jpg",
+      "width": 1100,
+      "height": 555,
+      "kb": 274,
+      "brochurePages": [
+        3
+      ],
+      "pdfXref": 7,
+      "label": "artists-impression",
+      "effectiveWidth": 1100
+    },
+    {
+      "file": "images/community/four-generations-family.jpg",
+      "width": 2382,
+      "height": 1202,
+      "kb": 424,
+      "brochurePages": [
+        5
+      ],
+      "pdfXref": 10,
+      "label": "illustration",
+      "effectiveWidth": 786
+    },
+    {
+      "file": "images/villas/villa-dusk-two-storey.jpg",
+      "width": 2382,
+      "height": 1453,
+      "kb": 513,
+      "brochurePages": [
+        6,
+        26
+      ],
+      "pdfXref": 12,
+      "label": "artists-impression",
+      "effectiveWidth": 595
+    },
+    {
+      "file": "images/community/garden-night-bollard-lights.jpg",
+      "width": 2382,
+      "height": 1438,
+      "kb": 368,
+      "brochurePages": [
+        7
+      ],
+      "pdfXref": 14,
+      "label": "artists-impression",
+      "effectiveWidth": 476
+    },
+    {
+      "file": "images/community/garden-jazzberry-love-sign.jpg",
+      "width": 1280,
+      "height": 853,
+      "kb": 376,
+      "brochurePages": [
+        8
+      ],
+      "pdfXref": 16,
+      "label": "proposed-facilities",
+      "effectiveWidth": 1152
+    },
+    {
+      "file": "images/amenities/sports-court-pool-deck.jpg",
+      "width": 1536,
+      "height": 1024,
+      "kb": 585,
+      "brochurePages": [
+        9
+      ],
+      "pdfXref": 18,
+      "label": "artists-impression",
+      "effectiveWidth": 1536
+    },
+    {
+      "file": "images/amenities/pergola-walkway-pool.jpg",
+      "width": 1280,
+      "height": 853,
+      "kb": 480,
+      "brochurePages": [
+        9
+      ],
+      "pdfXref": 19,
+      "label": "artists-impression",
+      "effectiveWidth": 1280
+    },
+    {
+      "file": "images/amenities/banquet-hall.jpg",
+      "width": 1280,
+      "height": 853,
+      "kb": 304,
+      "brochurePages": [
+        10
+      ],
+      "pdfXref": 21,
+      "label": "artists-impression",
+      "effectiveWidth": 1152
+    },
+    {
+      "file": "images/amenities/community-lawn-children-balloons.jpg",
+      "width": 1280,
+      "height": 853,
+      "kb": 347,
+      "brochurePages": [
+        10
+      ],
+      "pdfXref": 22,
+      "label": "artists-impression",
+      "effectiveWidth": 1152
+    },
+    {
+      "file": "images/amenities/playground-picket-fence.jpg",
+      "width": 1280,
+      "height": 853,
+      "kb": 324,
+      "brochurePages": [
+        11
+      ],
+      "pdfXref": 24,
+      "label": "artists-impression",
+      "effectiveWidth": 1024
+    },
+    {
+      "file": "images/amenities/playground-caterpillar-tunnel.jpg",
+      "width": 1280,
+      "height": 853,
+      "kb": 286,
+      "brochurePages": [
+        11
+      ],
+      "pdfXref": 25,
+      "label": "artists-impression",
+      "effectiveWidth": 896
+    },
+    {
+      "file": "images/illustrations/wellness-meditation-lineart.jpg",
+      "width": 2382,
+      "height": 979,
+      "kb": 98,
+      "brochurePages": [
+        12
+      ],
+      "pdfXref": 27,
+      "label": "graphic",
+      "effectiveWidth": 952
+    },
+    {
+      "file": "images/illustrations/retirement-bench-sunset.jpg",
+      "width": 2382,
+      "height": 1082,
+      "kb": 70,
+      "brochurePages": [
+        14
+      ],
+      "pdfXref": 30,
+      "label": "graphic",
+      "effectiveWidth": 476
+    },
+    {
+      "file": "images/illustrations/plots-grid.jpg",
+      "width": 2382,
+      "height": 1263,
+      "kb": 186,
+      "brochurePages": [
+        15
+      ],
+      "pdfXref": 32,
+      "label": "illustrative-not-a-layout-plan",
+      "effectiveWidth": 1429
+    },
+    {
+      "file": "images/illustrations/farm-landscape.jpg",
+      "width": 2382,
+      "height": 1263,
+      "kb": 99,
+      "brochurePages": [
+        16
+      ],
+      "pdfXref": 34,
+      "label": "illustration",
+      "effectiveWidth": 595
+    },
+    {
+      "file": "images/plans/master-plan.jpg",
+      "width": 1280,
+      "height": 1030,
+      "kb": 315,
+      "brochurePages": [
+        17
+      ],
+      "pdfXref": 36,
+      "label": "illustrative-master-plan",
+      "effectiveWidth": 1152
+    },
+    {
+      "file": "images/community/entrance-arrival-court.jpg",
+      "width": 1280,
+      "height": 544,
+      "kb": 205,
+      "brochurePages": [
+        18
+      ],
+      "pdfXref": 38,
+      "label": "artists-impression",
+      "effectiveWidth": 1280
+    },
+    {
+      "file": "images/community/entrance-avenue.jpg",
+      "width": 1672,
+      "height": 941,
+      "kb": 493,
+      "brochurePages": [
+        18
+      ],
+      "pdfXref": 39,
+      "label": "artists-impression",
+      "effectiveWidth": 1672
+    },
+    {
+      "file": "images/community/street-morning-walk.jpg",
+      "width": 1672,
+      "height": 941,
+      "kb": 532,
+      "brochurePages": [
+        19
+      ],
+      "pdfXref": 41,
+      "label": "artists-impression",
+      "effectiveWidth": 1672
+    },
+    {
+      "file": "images/community/street-elderly-couple-cyclist.jpg",
+      "width": 1672,
+      "height": 941,
+      "kb": 658,
+      "brochurePages": [
+        19
+      ],
+      "pdfXref": 42,
+      "label": "artists-impression",
+      "effectiveWidth": 1672
+    },
+    {
+      "file": "images/villas/villa-stone-timber-single-storey.jpg",
+      "width": 1600,
+      "height": 939,
+      "kb": 403,
+      "brochurePages": [
+        20
+      ],
+      "pdfXref": 44,
+      "label": "artists-impression",
+      "effectiveWidth": 1440
+    },
+    {
+      "file": "images/villas/villa-two-storey-day.jpg",
+      "width": 1600,
+      "height": 900,
+      "kb": 369,
+      "brochurePages": [
+        20,
+        26
+      ],
+      "pdfXref": 45,
+      "label": "artists-impression",
+      "effectiveWidth": 1600
+    },
+    {
+      "file": "images/plans/east-facing-ground-floor.jpg",
+      "width": 1680,
+      "height": 2194,
+      "kb": 820,
+      "brochurePages": [
+        21
+      ],
+      "pdfXref": 47,
+      "label": "illustrative-floor-plan",
+      "effectiveWidth": 1512
+    },
+    {
+      "file": "images/plans/east-facing-first-floor.jpg",
+      "width": 1680,
+      "height": 2194,
+      "kb": 793,
+      "brochurePages": [
+        21
+      ],
+      "pdfXref": 48,
+      "label": "illustrative-floor-plan",
+      "effectiveWidth": 1344
+    },
+    {
+      "file": "images/plans/north-facing-ground-floor.jpg",
+      "width": 2194,
+      "height": 1680,
+      "kb": 739,
+      "brochurePages": [
+        22
+      ],
+      "pdfXref": 50,
+      "label": "illustrative-floor-plan",
+      "effectiveWidth": 1755
+    },
+    {
+      "file": "images/plans/north-facing-first-floor.jpg",
+      "width": 2194,
+      "height": 1680,
+      "kb": 712,
+      "brochurePages": [
+        22
+      ],
+      "pdfXref": 51,
+      "label": "illustrative-floor-plan",
+      "effectiveWidth": 1755
+    },
+    {
+      "file": "images/plans/single-level-concept.jpg",
+      "width": 498,
+      "height": 1130,
+      "kb": 150,
+      "brochurePages": [
+        23
+      ],
+      "pdfXref": 53,
+      "label": "concept-illustration",
+      "effectiveWidth": 398
+    },
+    {
+      "file": "images/community/entrance-avenue-wide-crop.jpg",
+      "width": 1672,
+      "height": 603,
+      "kb": 386,
+      "brochurePages": [
+        25
+      ],
+      "pdfXref": 56,
+      "label": "artists-impression",
+      "effectiveWidth": 1672
+    },
+    {
+      "file": "images/villas/villa-stone-timber-wide-crop.jpg",
+      "width": 1600,
+      "height": 618,
+      "kb": 286,
+      "brochurePages": [
+        27
+      ],
+      "pdfXref": 59,
+      "label": "artists-impression",
+      "effectiveWidth": 1440
+    },
+    {
+      "file": "images/community/entrance-arrival-court-wide-crop.jpg",
+      "width": 1280,
+      "height": 366,
+      "kb": 174,
+      "brochurePages": [
+        29
+      ],
+      "pdfXref": 62,
+      "label": "artists-impression",
+      "effectiveWidth": 1280
+    }
+  ]
+}

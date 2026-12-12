@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jazzberry Villas — Phase 2 design directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box} body{margin:0;background:#0B0D0B;color:#EDE8DD;font:400 16px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none} img{display:block;width:100%}
+  .wrap{max-width:82rem;margin:auto;padding:clamp(2rem,6vw,5rem) clamp(1.25rem,4vw,4rem)}
+  header p{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:#D6AB4F;margin:0 0 1rem}
+  h1{font:500 clamp(2.2rem,5vw,4rem)/1.05 "Cormorant Garamond",serif;margin:0 0 1rem;max-width:18ch}
+  header div{color:#B5AD9C;max-width:62ch}
+  .cards{display:grid;gap:1.5rem;margin-top:3rem} @media(min-width:60rem){.cards{grid-template-columns:repeat(3,1fr)}}
+  .card{display:grid;grid-template-rows:auto 1fr;border:1px solid #ffffff1f;background:#121512;transition:border-color .3s,transform .5s cubic-bezier(.16,1,.3,1)}
+  .card:hover,.card:focus-visible{border-color:#D6AB4F;transform:translateY(-4px);outline:0}
+  .thumb{aspect-ratio:4/3;position:relative;overflow:hidden;display:grid;place-items:center;padding:1.5rem;text-align:center}
+  .thumb img{position:absolute;inset:0;height:100%;object-fit:cover}
+  .thumb span{position:relative}
+  .ta{color:#F3ECDF}.ta img{filter:brightness(.5) sepia(.2)} .ta span{font:500 clamp(1.5rem,2.2vw,2rem)/1 "Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.05em} .ta em{display:block;color:#ECCE78;text-transform:none;letter-spacing:0;font-size:1.1em}
+  .tb{background:#F6F1E7;color:#14241A;justify-items:start;text-align:left;grid-template-columns:1.2fr 1fr;gap:1rem;align-items:center} .tb img{position:relative;inset:auto;aspect-ratio:4/5;outline:1px solid #D6AB4F;outline-offset:6px} .tb span{font:300 clamp(1.4rem,2vw,1.9rem)/1.02 "Newsreader",serif;letter-spacing:-.02em} .tb em{color:#765414}
+  .tc{background:radial-gradient(80% 60% at 50% 40%,#34291A,#231C11);color:#F2E8D5;gap:.9rem;align-content:center} .tc span{font:400 clamp(1rem,1.5vw,1.3rem)/1.2 "Marcellus",serif;text-transform:uppercase;letter-spacing:.08em} .tc div{display:flex;gap:.5rem;justify-content:center;position:relative} .tc img{position:relative;inset:auto;width:27%;aspect-ratio:4/5;border:4px solid #F2E8D5} .tc img:first-child{transform:rotate(-5deg) translateX(18%)} .tc img:last-child{transform:rotate(5deg) translateX(-18%)} .tc img:nth-child(2){z-index:1}
+  .info{padding:1.5rem;display:grid;gap:.8rem;align-content:start}
+  .info h2{font:500 1.6rem/1.1 "Cormorant Garamond",serif;margin:0} .info h2 small{font:600 .7rem/1 "Hanken Grotesk";letter-spacing:.2em;color:#D6AB4F;text-transform:uppercase;display:block;margin-bottom:.6rem}
+  .info p{margin:0;color:#B5AD9C;font-size:.95rem}
+  .sw{display:flex;gap:6px;margin-top:.4rem}.sw i{width:26px;height:26px;border-radius:50%;border:1px solid #ffffff2e}
+  .rec{display:inline-block;font:600 .65rem/1 "Hanken Grotesk";letter-spacing:.18em;text-transform:uppercase;background:#D6AB4F;color:#111;padding:.5em .8em;justify-self:start}
+  .more{margin-top:3rem;display:grid;gap:1rem;border-top:1px solid #ffffff1f;padding-top:2rem;color:#B5AD9C;max-width:70ch}
+  .more a{color:#ECCE78;border-bottom:1px solid #ECCE7855} code{background:#ffffff14;padding:.1em .4em;border-radius:3px;font-size:.9em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p>Jazzberry Villas · Phase 2</p>
+    <h1>Three directions, one design system</h1>
+    <div>Each prototype is a working hero with the same five sections underneath, so you can compare like with like. Every word is from the brochure. Every image is one of the brochure's artist's impressions, used at a size it can carry. Open each one on a phone as well.</div>
+  </header>
+
+  <div class="cards">
+    <a class="card" href="a-evening-estate/">
+      <div class="thumb ta"><img src="assets/entrance-avenue.jpg" alt=""><span>Four generations.<em>One community.</em></span></div>
+      <div class="info"><span class="rec">Recommended</span><h2><small>Direction A</small>Evening Estate</h2>
+        <p>Lights coming on across a private estate at dusk. The brochure's own forest-night and gold, a full-screen opening scene, slow weighted motion.</p>
+        <div class="sw"><i style="background:#000F05"></i><i style="background:#231C11"></i><i style="background:#00031F"></i><i style="background:#D6AB4F"></i><i style="background:#F3ECDF"></i></div></div>
+    </a>
+    <a class="card" href="b-daybreak/">
+      <div class="thumb tb"><span>Four generations. <em><i>One community.</i></em></span><img src="assets/street-morning-walk.jpg" alt=""></div>
+      <div class="info"><h2><small>Direction B</small>Daybreak</h2>
+        <p>Morning light on ivory. An editorial, framed layout that never stretches an image past its real size. The calmest and fastest of the three.</p>
+        <div class="sw"><i style="background:#F6F1E7"></i><i style="background:#ECE4D3"></i><i style="background:#14241A"></i><i style="background:#765414"></i><i style="background:#D6AB4F"></i></div></div>
+    </a>
+    <a class="card" href="c-heirloom/">
+      <div class="thumb tc"><span>Four generations.<br>One community.</span><div><img src="assets/street-morning-walk.jpg" alt=""><img src="assets/community-lawn-children-balloons.jpg" alt=""><img src="assets/sports-court-pool-deck.jpg" alt=""></div></div>
+      <div class="info"><h2><small>Direction C</small>Heirloom</h2>
+        <p>The family album. Mounted plates on espresso, inscriptional capitals, a day at Jazzberry told in three prints that lay out as you scroll.</p>
+        <div class="sw"><i style="background:#231C11"></i><i style="background:#2E2518"></i><i style="background:#2D0000"></i><i style="background:#D6AB4F"></i><i style="background:#F2E8D5"></i></div></div>
+    </a>
+  </div>
+
+  <div class="more">
+    <p><a href="system.html">Design system</a>: colour pairs with live contrast ratios, the type scale, buttons, cards and motion, switchable between A, B and C.</p>
+    <p>Add <code>?reduced</code> to any prototype address to see the still version that visitors with animations turned off will get. Reload a page to replay its intro.</p>
+    <p>The full write-up, with strengths, risks and my recommendation, is in <code>site/docs/PHASE-2-DESIGN-DIRECTION.md</code>.</p>
+  </div>
+</div>
+</body>
+</html>

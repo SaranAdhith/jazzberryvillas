@@ -1,0 +1,61 @@
+{
+  "_note": "Amenity chapters, verbatim from the brochure. Every amenity here is proposed or envisioned and subject to the final approved master plan. Keep 'where provided' wherever the brochure uses it.",
+  "caveat": "Amenities and facilities described as envisioned or proposed are subject to the final approved master plan, statutory approvals and applicable regulations.",
+  "chapters": [
+    {
+      "key": "sports-pool-leisure",
+      "eyebrow": "Play. Swim. Unwind.",
+      "title": "Sports, pool and leisure",
+      "body": "Sunlit leisure decks, a pool and a glass-walled sports court bring fitness and recreation into everyday life.",
+      "points": [
+        "Swimming and leisure facilities, where provided",
+        "Covered sports court with stepped seating",
+        "Vine-covered pergola walkways beside the water",
+        "Evening lighting along the pathways"
+      ],
+      "images": ["images/amenities/sports-court-pool-deck.jpg", "images/amenities/pergola-walkway-pool.jpg"],
+      "label": "artists-impression",
+      "_source": "brochure p9"
+    },
+    {
+      "key": "banquet-lawns",
+      "eyebrow": "Celebrations and gatherings",
+      "title": "Banquet and community lawns",
+      "body": "A stone-clad banquet hall opens to lawns and shaded sit-outs, ready for birthdays, festivals and family milestones.",
+      "points": [
+        "Banquet hall for family celebrations",
+        "Open lawns and permeable paved courts",
+        "Shaded seating and garden sit-outs",
+        "Children and families sharing outdoor spaces"
+      ],
+      "images": ["images/amenities/banquet-hall.jpg", "images/amenities/community-lawn-children-balloons.jpg"],
+      "label": "artists-impression",
+      "_source": "brochure p10"
+    },
+    {
+      "key": "playground",
+      "eyebrow": "Children's play",
+      "title": "A playground for every childhood",
+      "body": "A safe, sunlit play area with climbing frames, slides, swings and a tunnel gives children room to run, while parents and grandparents look on.",
+      "points": [
+        "Sand play area with slides, swings and see-saws",
+        "Climbing dome and caterpillar tunnel",
+        "Picket-fenced play zones beside green lawns",
+        "Pet-friendly open spaces"
+      ],
+      "images": ["images/amenities/playground-picket-fence.jpg", "images/amenities/playground-caterpillar-tunnel.jpg"],
+      "label": "artists-impression",
+      "_source": "brochure p11"
+    }
+  ],
+  "amenityZone": {
+    "items": ["Clubhouse", "Swimming and leisure area", "Sports turf", "Children's play area"],
+    "qualifier": "Proposed",
+    "_source": "brochure p17"
+  },
+  "_dataIssues": [
+    "No amenity has a size, capacity, opening date or delivery commitment in the brochure.",
+    "The brochure never says which amenities are confirmed and which are possibilities. p8 calls the list 'community lifestyle possibilities' and swimming is 'where provided' on p8, p9 and p23.",
+    "p11 says 'pet-friendly open spaces': confirm this is the community's policy before it is published as a feature."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "_note": "Wellness living, managed community services and peaceful retirement, verbatim from the brochure.",
+  "wellness": {
+    "title": "Wellness living",
+    "lede": "True prosperity is also measured by good health, peace of mind, meaningful relationships and the ability to enjoy life.",
+    "dimensions": [
+      { "key": "physical", "title": "Physical wellness", "body": "Walking, fitness and outdoor activities" },
+      { "key": "mental", "title": "Mental wellness", "body": "Meditation, yoga and peaceful gardens" },
+      { "key": "social", "title": "Social wellness", "body": "Community gatherings and group activities" },
+      { "key": "family", "title": "Family wellness", "body": "Shared spaces and intergenerational interaction" },
+      { "key": "senior", "title": "Senior wellness", "body": "Relaxation, companionship and accessible spaces" },
+      { "key": "nature", "title": "Nature wellness", "body": "Green surroundings and outdoor experiences" }
+    ],
+    "statement": "Live well. Age gracefully. Stay connected.",
+    "image": "images/illustrations/wellness-meditation-lineart.jpg",
+    "_source": "brochure p12"
+  },
+  "services": {
+    "eyebrow": "Effortless living",
+    "title": "Services at your doorstep",
+    "lede": "Permanent on-board staff, managed by the Villa Welfare Association, take care of everyday needs so families can simply enjoy their homes.",
+    "items": [
+      { "no": "01", "key": "security", "title": "Security", "body": "Round-the-clock security personnel for the gate, streets and common areas." },
+      { "no": "02", "key": "cloud-kitchen", "title": "In-house cloud kitchen", "body": "Freshly prepared meals from a community kitchen, delivered to your villa." },
+      { "no": "03", "key": "laundry", "title": "Laundry", "body": "Laundry service run within the community." },
+      { "no": "04", "key": "housekeeping", "title": "Housekeeping", "body": "Trained housekeeping staff for homes and common spaces." },
+      { "no": "05", "key": "electrical", "title": "Electrical maintenance", "body": "On-site electricians for quick repairs and routine upkeep." },
+      { "no": "06", "key": "plumbing", "title": "Plumbing maintenance", "body": "On-site plumbers for leaks, fittings and regular servicing." },
+      { "no": "07", "key": "gym", "title": "Gym training", "body": "A trainer to guide fitness routines for all ages." },
+      { "no": "08", "key": "yoga", "title": "Yoga training", "body": "Regular yoga sessions for body, mind and peace of mind." }
+    ],
+    "body": "Every service is managed collectively by the Villa Welfare Association, giving residents transparent, community-run upkeep and a dependable standard of care.",
+    "statement": "Live in a home that looks after itself.",
+    "caveat": "Scope, staffing and charges will be finalised by the Villa Welfare Association.",
+    "_note": "The caveat must be shown in full wherever the services appear.",
+    "_dataIssues": [
+      "The brochure does not say whether the Villa Welfare Association exists yet, who forms it, or what the maintenance charges will be.",
+      "'Round-the-clock security' and 'permanent on-board staff' are firm promises printed next to a caveat that scope and staffing are not final. CLIENT TO CONFIRM the wording."
+    ],
+    "_source": "brochure p13"
+  },
+  "retirement": {
+    "eyebrow": "Peaceful retirement",
+    "title": "Your golden years deserve the best",
+    "lede": "Retirement is the beginning of a beautiful new chapter: a life filled with comfort, dignity, peace and companionship.",
+    "points": [
+      "Calm and green surroundings",
+      "Comfortable residential options",
+      "Spaces for morning walks and relaxation",
+      "Opportunities for yoga and wellness activities",
+      "Social interaction with like-minded residents",
+      "Community celebrations and recreation",
+      "A welcome for visiting children and grandchildren",
+      "The freedom to enjoy time at your own pace"
+    ],
+    "body": "Downsizing from a large family home, or looking for a peaceful place to retire? Discover a community where life continues to be meaningful.",
+    "statement": "Your golden years. Your beautiful surroundings. Your extended family.",
+    "image": "images/illustrations/retirement-bench-sunset.jpg",
+    "_dataIssues": [
+      "No medical, assisted-living or emergency-care provision is mentioned anywhere in the brochure. The website must not imply any."
+    ],
+    "_source": "brochure p14"
+  }
+}
